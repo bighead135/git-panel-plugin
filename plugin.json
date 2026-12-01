@@ -1,6 +1,6 @@
 {
   "name": "git-panel",
-  "displayName": "Git Side Panel",
+  "displayName": "Git Panel",
   "description": "Visual Git Source Control panel in the side pane: inspect status and diffs, stage/unstage files, commit, switch/create branches, and pull/push.",
   "version": "1.0.0",
   "logo": "assets/logo.svg",
