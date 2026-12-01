@@ -1,0 +1,21 @@
+{
+  "name": "git-panel",
+  "displayName": "Git Source Control",
+  "description": "Visual Git Source Control panel in the side pane: inspect status and diffs, stage/unstage files, commit, switch/create branches, and pull/push.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "nguye",
+    "url": "https://github.com/your-username"
+  },
+  "homepage": "https://github.com/your-username/antigravity-git-panel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/antigravity-git-panel"
+  },
+  "suggestedPrompts": [
+    "Mở bảng Git Source Control ở khung bên cạnh",
+    "Kiểm tra trạng thái Git và tóm tắt các thay đổi hiện tại",
+    "Xem lịch sử commit gần đây của repository"
+  ]
+}
