@@ -22,7 +22,7 @@ A visual **Git Source Control** UI plugin (MCP App) for **Google Antigravity**, 
 ### Option 1: Using Antigravity CLI
 
 ```bash
-agy plugin install https://github.com/your-username/antigravity-git-panel
+agy plugin install https://github.com/bighead135/git-panel-plugin
 ```
 
 ### Option 2: Manual clone
@@ -33,7 +33,7 @@ Clone this repository into your Antigravity plugins directory:
 - **macOS / Linux:** `~/.gemini/config/plugins/git-panel`
 
 ```bash
-git clone https://github.com/your-username/antigravity-git-panel ~/.gemini/config/plugins/git-panel
+git clone https://github.com/bighead135/git-panel-plugin ~/.gemini/config/plugins/git-panel
 ```
 
 Then open **Git** from the side pane `+` menu or the left sidebar.
